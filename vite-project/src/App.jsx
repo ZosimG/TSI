@@ -16,14 +16,14 @@ function App() {
   return (
     <>
       <BrowserRouter>
-      <Header />
+        <Header />
         <Routes>
           <Route path="/" element={<Home></Home>} />
           <Route path="/about" element={<About></About>} />
           <Route path="/login" element={<Login></Login>} />
           <Route path="/register" element={<Register></Register>} />
         </Routes>
-      <Footer />
+        <Footer />
       </BrowserRouter>
     </>
   );
